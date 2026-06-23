@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Audio & Lumínica Industrial | Catálogo Dinámico</title>
-    <!-- Tailwind CSS vía CDN para diseño inmediato -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
         .industrial-grid {
@@ -15,7 +14,6 @@
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans">
 
-    <!-- Navegación Corporativa -->
     <nav class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
         <div class="text-xl font-black tracking-wider text-white">AUDIO<span class="text-cyan-500">TEC</span></div>
         <div class="flex space-x-8 text-sm font-medium text-slate-400">
@@ -23,8 +21,7 @@
         </div>
     </nav>
 
-    <!-- Hero de Ingeniería -->
-    <header class="industrial-grid h-[45vh] flex items-center px-6 md:px-20">
+    <header class="industrial-grid h-[35vh] flex items-center px-6 md:px-20">
         <div class="max-w-3xl">
             <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase bg-cyan-950/50 border border-cyan-800/60 px-3 py-1 rounded">Infraestructura Corporativa</span>
             <h1 class="text-3xl md:text-5xl font-light tracking-tight text-white mt-4">
@@ -33,45 +30,50 @@
         </div>
     </header>
 
-    <!-- Sección del Catálogo Dinámico -->
     <section id="catalogo" class="py-16 px-6 md:px-20 bg-slate-900">
         <div class="mb-12 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div>
                 <h2 class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Datos Sincronizados</h2>
                 <p class="text-2xl font-bold text-white mt-2">Soluciones de Audio e Iluminación en Paraguay</p>
             </div>
-            <!-- Estado de conexión -->
             <div id="db-status" class="text-xs bg-slate-950 border border-slate-800 px-3 py-1.5 rounded text-slate-400 flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-amber-500 inline-block animate-pulse"></span> Conectando a Google Sheets...
             </div>
         </div>
 
-        <!-- Contenedor donde JavaScript inyectará los productos -->
         <div id="contenedor-productos" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Las tarjetas se generan dinámicamente aquí -->
-        </div>
+            </div>
     </section>
 
-  <!-- LÓGICA JAVASCRIPT PARA LEER TU GOOGLE SHEETS -->
-<script>
-    const URL_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSknut145WNkYw41Z2L9WqmHKYx-16pd57heWEG3kK7rOrJyyz90vp0wTjhPBEMgdtW08K6pxWwC_s/pub?output=csv";
+    <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-600">
+        © 2026 AUDIOTEC Soluciones Industriales. Conectado a base de datos distribuida.
+    </footer>
 
-    async function cargarCatalogoEstructural() {
+    <script>
+        // Enlace CSV Corregido y Unificado sin caracteres rotos
+        const URL_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSknut145WNkYw41Z2L9WqmHKYx-16pd57heWEG3kK7rOrJyyz90vp0wTjhPBEMgdtW08K6pxWwC_s/pub?output=csv"; 
+
+        async function cargarCatalogoEstructural() {
+            const contenedor = document.getElementById('contenedor-productos');
+            const status = document.getElementById('db-status');
+
+            if (!contenedor || !status) return;
 
             try {
                 const respuesta = await fetch(URL_CSV);
+                if (!respuesta.ok) throw new Error("Status " + respuesta.status);
+                
                 const datosBrutos = await respuesta.text();
                 
                 // Procesar filas del CSV de forma segura
                 const filas = datosBrutos.split('\n').map(fila => {
-                    // Expresión regular para separar por comas respetando comillas si hay textos complejos
                     return fila.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/).map(celda => celda.replace(/^"|"\r?$/g, '').trim());
                 });
 
-                // Limpiar contenedor
+                // Limpiar contenedor antes de inyectar
                 contenedor.innerHTML = '';
                 
-                // Omitir la fila 1 (Cabeceras: ID, Categoria, Producto...) y recorrer los datos
+                // Recorrer los datos omitiendo las cabeceras (Fila 1)
                 for(let i = 1; i < filas.length; i++) {
                     const [id, categoria, producto, especificacion, representante, precio] = filas[i];
                     
@@ -95,7 +97,7 @@
                                     <span class="text-xs text-slate-500">Representante: <strong class="text-slate-300 block font-normal">${representante}</strong></span>
                                     <span class="text-lg font-bold text-white tracking-tight">₲ ${precio}</span>
                                 </div>
-                                <a href="https://wa.me/5959XXXXXXXX?text=Hola,%20me%20interesa%20adquirir%20o%20cotizar%20el%20producto%20${encodeURIComponent(producto)}%20con%20ID%20${id}." 
+                                <a href="https://wa.me/595981123456?text=Hola,%20me%20interesa%20adquirir%20o%20cotizar%20el%20producto%20${encodeURIComponent(producto)}%20con%20ID%20${id}." 
                                    target="_blank" 
                                    class="w-full block text-center bg-slate-900 hover:bg-cyan-950 border border-slate-800 hover:border-cyan-500/40 text-slate-300 hover:text-white text-xs font-bold py-2.5 rounded transition uppercase tracking-wider">
                                     Consultar Disponibilidad
