@@ -3,100 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Audio & Lumínica Industrial | Soluciones de Alto Rendimiento</title>
-    <!-- Tailwind CSS vía CDN para diseño inmediato sin configuración -->
+    <title>Audio & Lumínica Industrial | Catálogo Dinámico</title>
+    <!-- Tailwind CSS vía CDN para diseño inmediato -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
         .industrial-grid {
-            background-image: linear-gradient(rgba(17, 24, 39, 0.9), rgba(17, 24, 39, 0.9)), url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200&q=80');
+            background-image: linear-gradient(rgba(17, 24, 39, 0.95), rgba(17, 24, 39, 0.95)), url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200&q=80');
             background-size: cover; background-position: center;
         }
     </style>
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans">
 
-    <!-- Navegación Corporativa Estilo Cunova -->
+    <!-- Navegación Corporativa -->
     <nav class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
         <div class="text-xl font-black tracking-wider text-white">AUDIO<span class="text-cyan-500">TEC</span></div>
-        <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
-            <a href="#soluciones" class="hover:text-white transition">Soluciones</a>
-            <a href="#especificaciones" class="hover:text-white transition">Especificaciones Técnicas</a>
-            <a href="#distribuidores" class="hover:text-white transition">Red en Paraguay</a>
+        <div class="flex space-x-8 text-sm font-medium text-slate-400">
+            <a href="#catalogo" class="hover:text-white transition">Catálogo en Tiempo Real</a>
         </div>
-        <a href="https://wa.me/5959XXXXXXXX?text=Solicito%20catálogo%20técnico%20corporativo." target="_blank" class="bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold px-4 py-2 rounded uppercase tracking-wider transition">
-            Contacto Directo
-        </a>
     </nav>
 
-    <!-- Hero de Ingeniería (Impacto Visual Alto) -->
-    <header class="industrial-grid h-[70vh] flex items-center px-6 md:px-20">
+    <!-- Hero de Ingeniería -->
+    <header class="industrial-grid h-[45vh] flex items-center px-6 md:px-20">
         <div class="max-w-3xl">
-            <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase bg-cyan-950/50 border border-cyan-800/60 px-3 py-1 rounded">Sistemas de Alta Presión Acústica</span>
-            <h1 class="text-4xl md:text-6xl font-light tracking-tight text-white mt-4">
-                Ingeniería acústica y lumínica para <span class="font-semibold text-cyan-500">infraestructuras críticas</span>.
+            <span class="text-xs font-bold tracking-widest text-cyan-400 uppercase bg-cyan-950/50 border border-cyan-800/60 px-3 py-1 rounded">Infraestructura Corporativa</span>
+            <h1 class="text-3xl md:text-5xl font-light tracking-tight text-white mt-4">
+                Matrices técnicas conectadas con <span class="font-semibold text-cyan-500">importadores oficiales</span>.
             </h1>
-            <p class="mt-6 text-slate-400 text-lg max-w-xl">
-                Desarrollo de matrices de sonido e iluminación integrada para auditorios, plantas industriales y complejos comerciales en Paraguay.
-            </p>
         </div>
     </header>
 
-    <!-- Sección de Aplicaciones por Segmento -->
-    <section id="soluciones" class="py-20 px-6 md:px-20 bg-slate-900">
-        <div class="mb-12">
-            <h2 class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Campos de Aplicación</h2>
-            <p class="text-3xl font-bold text-white mt-2">Soluciones adaptadas al rendimiento requerido</p>
+    <!-- Sección del Catálogo Dinámico -->
+    <section id="catalogo" class="py-16 px-6 md:px-20 bg-slate-900">
+        <div class="mb-12 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+                <h2 class="text-xs font-bold tracking-widest text-cyan-400 uppercase">Datos Sincronizados</h2>
+                <p class="text-2xl font-bold text-white mt-2">Soluciones de Audio e Iluminación en Paraguay</p>
+            </div>
+            <!-- Estado de conexión -->
+            <div id="db-status" class="text-xs bg-slate-950 border border-slate-800 px-3 py-1.5 rounded text-slate-400 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-amber-500 inline-block animate-pulse"></span> Conectando a Google Sheets...
+            </div>
         </div>
-        <div class="grid md:grid-cols-3 gap-8">
-            <!-- Tarjeta 1 -->
-            <div class="border border-slate-800 p-8 rounded bg-slate-950/50 hover:border-cyan-500/50 transition group">
-                <div class="w-12 h-12 bg-cyan-950 rounded flex items-center justify-center text-cyan-400 font-bold mb-6 group-hover:bg-cyan-500 group-hover:text-slate-950 transition">01</div>
-                <h3 class="text-xl font-bold text-white mb-3">Integración Arquitectónica</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Cálculo de dispersión lumínica y acústica en salas de conferencias, teatros y fachadas corporativas bajo normas internacionales.</p>
-            </div>
-            <!-- Tarjeta 2 -->
-            <div class="border border-slate-800 p-8 rounded bg-slate-950/50 hover:border-cyan-500/50 transition group">
-                <div class="w-12 h-12 bg-cyan-950 rounded flex items-center justify-center text-cyan-400 font-bold mb-6 group-hover:bg-cyan-500 group-hover:text-slate-950 transition">02</div>
-                <h3 class="text-xl font-bold text-white mb-3">Refuerzo de Sonido Comercial</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Sistemas de altavoces de línea de voltaje constante para distribución uniforme de audio en centros de distribución y complejos comerciales.</p>
-            </div>
-            <!-- Tarjeta 3 -->
-            <div class="border border-slate-800 p-8 rounded bg-slate-950/50 hover:border-cyan-500/50 transition group">
-                <div class="w-12 h-12 bg-cyan-950 rounded flex items-center justify-center text-cyan-400 font-bold mb-6 group-hover:bg-cyan-500 group-hover:text-slate-950 transition">03</div>
-                <h3 class="text-xl font-bold text-white mb-3">Estudios de Grabación & Broadcast</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">Monitoreo de precisión y microfonía profesional de alta inmunidad a interferencias electromagnéticas RF.</p>
-            </div>
+
+        <!-- Contenedor donde JavaScript inyectará los productos -->
+        <div id="contenedor-productos" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Las tarjetas se generan dinámicamente aquí -->
         </div>
     </section>
 
-    <!-- Enrutador Inteligente a WhatsApp (El Núcleo de Conversión) -->
-    <section id="distribuidores" class="py-20 px-6 md:px-20 border-t border-slate-900">
-        <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-3xl font-bold text-white">¿Necesitas especificaciones de ingeniería o cotización de volumen?</h2>
-            <p class="text-slate-400 mt-4 max-w-xl mx-auto">Selecciona tu departamento técnico de interés para abrir un canal de comunicación encriptado directo vía WhatsApp con nuestros coordinadores en Paraguay.</p>
-            
-            <div class="mt-10 grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
-                <a href="https://wa.me/5959XXXXXXXX?text=Hola,%20solicito%20asistencia%20del%20Departamento%20de%20Ingeniería%20Acústica%20para%20un%20proyecto." target="_blank" class="flex items-center justify-between p-4 bg-slate-900 hover:bg-slate-850 rounded border border-slate-800 transition text-left group">
-                    <div>
-                        <p class="text-white font-semibold text-sm group-hover:text-cyan-400 transition">Ingeniería & Proyectos</p>
-                        <p class="text-xs text-slate-500">Cálculo acústico y diagramas de flujo</p>
-                    </div>
-                    <span class="text-cyan-500 font-bold">→</span>
-                </a>
-                <a href="https://wa.me/5959XXXXXXXX?text=Hola,%20solicito%20la%20lista%20de%20precios%20FOB/Mayorista%20para%20Distribución%20en%20Paraguay." target="_blank" class="flex items-center justify-between p-4 bg-slate-900 hover:bg-slate-850 rounded border border-slate-800 transition text-left group">
-                    <div>
-                        <p class="text-white font-semibold text-sm group-hover:text-cyan-400 transition">Distribución & Logística</p>
-                        <p class="text-xs text-slate-500">Lotes mayoristas para revendedores</p>
-                    </div>
-                    <span class="text-cyan-500 font-bold">→</span>
-                </a>
-            </div>
-        </div>
-    </section>
+  <!-- LÓGICA JAVASCRIPT PARA LEER TU GOOGLE SHEETS -->
+<script>
+    const URL_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSknut145WNkYw41Z2L9WqmHKYx-16pd57heWEG3kK7rOrJyyz90vp0wTjhPBEMgdtW08K6pxWwC_s/pub?output=csv";
 
-    <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-600">
-        © 2026 AUDIOTEC Soluciones Industriales. Inspirado en arquitectura de datos abiertos.
-    </footer>
+    async function cargarCatalogoEstructural() {
 
+            try {
+                const respuesta = await fetch(URL_CSV);
+                const datosBrutos = await respuesta.text();
+                
+                // Procesar filas del CSV de forma segura
+                const filas = datosBrutos.split('\n').map(fila => {
+                    // Expresión regular para separar por comas respetando comillas si hay textos complejos
+                    return fila.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/).map(celda => celda.replace(/^"|"\r?$/g, '').trim());
+                });
+
+                // Limpiar contenedor
+                contenedor.innerHTML = '';
+                
+                // Omitir la fila 1 (Cabeceras: ID, Categoria, Producto...) y recorrer los datos
+                for(let i = 1; i < filas.length; i++) {
+                    const [id, categoria, producto, especificacion, representante, precio] = filas[i];
+                    
+                    // Validar que la fila contenga datos mínimos obligatorios
+                    if (!id || !producto) continue;
+
+                    // Crear la tarjeta visual con estructura técnica limpia
+                    const tarjetaHTML = `
+                        <div class="border border-slate-800 p-6 rounded bg-slate-950/40 hover:border-cyan-500/40 transition flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-start gap-2">
+                                    <span class="text-[10px] font-mono tracking-widest text-slate-500 bg-slate-900 px-2 py-0.5 rounded border border-slate-800">${id}</span>
+                                    <span class="text-xs font-semibold text-cyan-400 uppercase tracking-wider">${categoria}</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-white mt-4">${producto}</h3>
+                                <p class="text-slate-400 text-sm mt-2 leading-relaxed font-light">${especificacion}</p>
+                            </div>
+                            
+                            <div class="mt-6 pt-4 border-t border-slate-900/60">
+                                <div class="flex justify-between items-baseline mb-4">
+                                    <span class="text-xs text-slate-500">Representante: <strong class="text-slate-300 block font-normal">${representante}</strong></span>
+                                    <span class="text-lg font-bold text-white tracking-tight">₲ ${precio}</span>
+                                </div>
+                                <a href="https://wa.me/5959XXXXXXXX?text=Hola,%20me%20interesa%20adquirir%20o%20cotizar%20el%20producto%20${encodeURIComponent(producto)}%20con%20ID%20${id}." 
+                                   target="_blank" 
+                                   class="w-full block text-center bg-slate-900 hover:bg-cyan-950 border border-slate-800 hover:border-cyan-500/40 text-slate-300 hover:text-white text-xs font-bold py-2.5 rounded transition uppercase tracking-wider">
+                                    Consultar Disponibilidad
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                    contenedor.insertAdjacentHTML('beforeend', tarjetaHTML);
+                }
+
+                // Actualizar estado de conexión exitoso
+                status.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span> Base de datos sincronizada`;
+                status.className = "text-xs bg-emerald-950/30 border border-emerald-900/50 px-3 py-1.5 rounded text-emerald-400 flex items-center gap-2";
+
+            } catch (error) {
+                console.error("Error cargando la base de datos:", error);
+                status.innerHTML = `<span class="w-2 h-2 rounded-full bg-rose-500 inline-block"></span> Error de conexión`;
+                status.className = "text-xs bg-rose-950/30 border border-rose-900/50 px-3 py-1.5 rounded text-rose-400 flex items-center gap-2";
+            }
+        }
+
+        // Ejecutar la carga automática al abrir la página
+        window.addEventListener('DOMContentLoaded', cargarCatalogoEstructural);
+    </script>
 </body>
 </html>
